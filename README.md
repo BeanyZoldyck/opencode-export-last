@@ -87,4 +87,4 @@ With Node.js 22 or later, run `npm ci`, `npm test` and `npm run typecheck`.
 
 ## License
 
-[Apache-2.0](LICENSE)
+[PNAI 1.0](LICENSE)

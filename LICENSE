@@ -1,202 +1,212 @@
+Permissive Non-Appropriative Intelligence License (PNAI)
+Version 1.0
 
-                                 Apache License
-                           Version 2.0, January 2004
-                        http://www.apache.org/licenses/
+Copyright (c) 2026 BeanyZoldyck
 
-   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+1. Permission
 
-   1. Definitions.
+Each rights holder who applies this license (the Licensor) grants you a
+worldwide, nonexclusive, royalty-free license under the copyright and
+database rights the Licensor controls to use, copy, extract, reuse,
+modify, publish, display, perform, distribute and sell the material so
+identified (the Work), including modified versions. Each recipient
+receives this grant directly from the Licensor. It lasts for the term
+of those rights and is irrevocable subject to Sections 2 through 4.
+No patent or trademark rights are granted.
 
-      "License" shall mean the terms and conditions for use, reproduction,
-      and distribution as defined by Sections 1 through 9 of this document.
+The Licensor expressly reserves text and data mining rights to the
+extent permitted by law, including under Article 4(3) of Directive
+(EU) 2019/790. Permission under this grant to copy, extract, adapt or
+reuse the Work for the activities in Section 3 is conditional on
+compliance with that section.
 
-      "Licensor" shall mean the copyright owner or entity authorized by
-      the copyright owner that is granting the License.
+Nothing here restricts acts permitted independently of this grant,
+including under another license or a statutory exception. Later versions
+of this license do not change this grant.
 
-      "Legal Entity" shall mean the union of the acting entity and all
-      other entities that control, are controlled by, or are under common
-      control with that entity. For the purposes of this definition,
-      "control" means (i) the power, direct or indirect, to cause the
-      direction or management of such entity, whether by contract or
-      otherwise, or (ii) ownership of fifty percent (50%) or more of the
-      outstanding shares, or (iii) beneficial ownership of such entity.
+2. Notices
 
-      "You" (or "Your") shall mean an individual or Legal Entity
-      exercising permissions granted by this License.
+When distributing the Work or a substantial portion of it, modified or
+not, include its copyright notices and this license. Identify changes
+and preserve separate rights notices. You may license your additions
+separately subject to Section 3. Additional terms must not restrict the
+rights recipients receive in the Work. Merely combining the Work with
+independent material does not place that material under this license.
 
-      "Source" form shall mean the preferred form for making modifications,
-      including but not limited to software source code, documentation
-      source, and configuration files.
+3. Non-Siloed Clause
 
-      "Object" form shall mean any form resulting from mechanical
-      transformation or translation of a Source form, including but
-      not limited to compiled object code, generated documentation,
-      and conversions to other media types.
+3.1. What triggers the clause
 
-      "Work" shall mean the work of authorship, whether in Source or
-      Object form, made available under the License, as indicated by a
-      copyright notice that is included in or attached to the work
-      (an example is provided in the Appendix below).
+If you rely on this grant to use any part of the Work as an example,
+target, reward or other signal to fit or update a model's parameters,
+the resulting model is covered. One example in one training step is
+enough. Pretraining, fine-tuning and training on preferences count.
+Converting the Work to another representation does not avoid this rule.
+Section 3.3 also covers preparation of data before training.
 
-      "Derivative Works" shall mean any work, whether in Source or Object
-      form, that is based on (or derived from) the Work and for which the
-      editorial revisions, annotations, elaborations, or other modifications
-      represent, as a whole, an original work of authorship. For the purposes
-      of this License, Derivative Works shall not include works that remain
-      separable from, or merely link (or bind by name) to the interfaces of,
-      the Work and Derivative Works thereof.
+If the Work includes model weights, using those weights under this
+grant as a base, component or teacher also covers the resulting model.
+For each covered model, the same conditions apply to successors you
+produce by further training, merging, pruning, quantizing or distilling
+it, through any number of stages. Distillation includes training on a
+teacher's responses, labels, scores, logits or internal representations.
+The student has its own release obligation even if you release the
+teacher. These conditions do not depend on copying the teacher's weights.
 
-      "Contribution" shall mean any work of authorship, including
-      the original version of the Work and any modifications or additions
-      to that Work or Derivative Works thereof, that is intentionally
-      submitted to Licensor for inclusion in the Work by the copyright owner
-      or by an individual or Legal Entity authorized to submit on behalf of
-      the copyright owner. For the purposes of this definition, "submitted"
-      means any form of electronic, verbal, or written communication sent
-      to the Licensor or its representatives, including but not limited to
-      communication on electronic mailing lists, source code control systems,
-      and issue tracking systems that are managed by, or on behalf of, the
-      Licensor for the purpose of discussing and improving the Work, but
-      excluding communication that is conspicuously marked or otherwise
-      designated in writing by the copyright owner as "Not a Contribution."
+Using software as a tool, inference, search, retrieval and evaluation
+alone do not trigger disclosure. This exclusion does not cover preparing
+training data, distillation or updating model parameters. Hosting an
+unchanged model already released in compliance with this license does
+not require another copy of the same release. Section 3.2 still applies
+to donations.
 
-      "Contributor" shall mean Licensor and any individual or Legal Entity
-      on behalf of whom a Contribution has been received by Licensor and
-      subsequently incorporated within the Work.
+The rules apply to individuals and organizations alike. They cover work
+you perform, commission or direct, including through contractors and
+affiliates. An affiliate controls, is controlled by, or shares common
+control with you. Control means the power to direct management or policy.
+Dividing a project among parties, jobs or checkpoints does not restart
+a deadline or narrow the required release.
 
-   2. Grant of Copyright License. Subject to the terms and conditions of
-      this License, each Contributor hereby grants to You a perpetual,
-      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
-      copyright license to reproduce, prepare Derivative Works of,
-      publicly display, publicly perform, sublicense, and distribute the
-      Work and such Derivative Works in Source or Object form.
+3.2. When to release a model
 
-   3. Grant of Patent License. Subject to the terms and conditions of
-      this License, each Contributor hereby grants to You a perpetual,
-      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
-      (except as stated in this section) patent license to make, have made,
-      use, offer to sell, sell, import, and otherwise transfer the Work,
-      where such license applies only to those patent claims licensable
-      by such Contributor that are necessarily infringed by their
-      Contribution(s) alone or by combination of their Contribution(s)
-      with the Work to which such Contribution(s) was submitted. If You
-      institute patent litigation against any entity (including a
-      cross-claim or counterclaim in a lawsuit) alleging that the Work
-      or a Contribution incorporated within the Work constitutes direct
-      or contributory patent infringement, then any patent licenses
-      granted to You under this License for that Work shall terminate
-      as of the date such litigation is filed.
+For each covered version due under this section, publish either the
+data or the weights under Sections 3.4 and 3.5, except that (b) requires
+weights. You may train for commercial purposes. You may sell access or
+products incorporating the model after the required release.
 
-   4. Redistribution. You may reproduce and distribute copies of the
-      Work or Derivative Works thereof in any medium, with or without
-      modifications, and in Source or Object form, provided that You
-      meet the following conditions:
+  (a) Release before distributing the version, giving others access
+      to it (including through a service), putting it into production
+      or earning revenue from its use, whichever comes first. Paid
+      subscriptions, advertising and bundled access count as revenue.
+      Confidential development and testing by contractors acting solely
+      on your instructions do not count as giving others access.
 
-      (a) You must give any other recipients of the Work or
-          Derivative Works a copy of this License; and
+  (b) Before accepting voluntary donations to support a covered model,
+      its development or a service offering it, publish its weights.
+      A data release alone does not qualify. A payment that buys access,
+      features or services is a sale, not a voluntary donation.
 
-      (b) You must cause any modified files to carry prominent notices
-          stating that You changed the files; and
+  (c) For each training run, publish the latest version within 90
+      days of the first covered use and at the end of each subsequent
+      90-day period in which parameters change. Publish the final
+      version within 30 days of completion or abandonment if the run
+      produced a model. Pauses and resumptions are part of the same
+      run. The earliest applicable deadline controls. For a successor
+      produced without a training run, release within 30 days of its
+      creation unless (a) or (b) requires earlier release.
 
-      (c) You must retain, in the Source form of any Derivative Works
-          that You distribute, all copyright, patent, trademark, and
-          attribution notices from the Source form of the Work,
-          excluding those notices that do not pertain to any part of
-          the Derivative Works; and
+  (d) Private fine-tuning of an existing model is exempt from (c) while
+      confined to noncommercial experimentation. This exception does not
+      cover distillation, pretraining or a separate data release due
+      under Section 3.3. If the experiment ends without leaving this
+      exception, no release is due. If it leaves the exception, (a) and
+      (b) apply before the triggering activity, and the time periods in
+      (c) start when the exception ends. For a completed fine-tune,
+      treat that date as the completion date for purposes of (c).
 
-      (d) If the Work includes a "NOTICE" text file as part of its
-          distribution, then any Derivative Works that You distribute must
-          include a readable copy of the attribution notices contained
-          within such NOTICE file, excluding those notices that do not
-          pertain to any part of the Derivative Works, in at least one
-          of the following places: within a NOTICE text file distributed
-          as part of the Derivative Works; within the Source form or
-          documentation, if provided along with the Derivative Works; or,
-          within a display generated by the Derivative Works, if and
-          wherever such third-party notices normally appear. The contents
-          of the NOTICE file are for informational purposes only and
-          do not modify the License. You may add Your own attribution
-          notices within Derivative Works that You distribute, alongside
-          or as an addendum to the NOTICE text from the Work, provided
-          that such additional attribution notices cannot be construed
-          as modifying the License.
+3.3. Data preparation and synthetic examples
 
-      You may add Your own copyright statement to Your modifications and
-      may provide additional or different license terms and conditions
-      for use, reproduction, or distribution of Your modifications, or
-      for any such Derivative Works as a whole, provided Your use,
-      reproduction, and distribution of the Work otherwise complies with
-      the conditions stated in this License.
+If you rely on this grant to assemble training or validation data from
+the Work, publish the complete collection as supplied under Section 3.5
+before selling, licensing, transferring or otherwise supplying it to
+another party, including an affiliate. This applies even without payment
+or training. Filtering, deduplication, translation, annotation, mixing
+and other processing do not remove this condition. A contractor handling
+data in confidence solely on your instructions may receive it without a
+release if it cannot independently use or resell it.
 
-   5. Submission of Contributions. Unless You explicitly state otherwise,
-      any Contribution intentionally submitted for inclusion in the Work
-      by You to the Licensor shall be under the terms and conditions of
-      this License, without any additional terms or conditions.
-      Notwithstanding the above, nothing herein shall supersede or modify
-      the terms of any separate license agreement you may have executed
-      with Licensor regarding such Contributions.
+If you generate training or validation examples from the Work or a
+covered teacher, preserve the examples and document how you made them.
+Include the generator and version, prompts or templates, sampling
+settings, filters and selection rules. Publish the examples and method
+under Section 3.5 before supplying the examples to others or selling
+access to them, or within 90 days of generation, whichever is earlier.
+A qualifying weights release for the model trained on those
+examples by that deadline satisfies this duty for internal use. It does
+not excuse a separate transfer of the data. The contractor exception
+above applies here too.
 
-   6. Trademarks. This License does not grant permission to use the trade
-      names, trademarks, service marks, or product names of the Licensor,
-      except as required for reasonable and customary use in describing the
-      origin of the Work and reproducing the content of the NOTICE file.
+Examples kept solely for a private experiment under Section 3.2(d)
+share its exception. When the exception ends, the 90-day period for
+those examples begins; any earlier supply or sale of access still
+requires prior compliance. Calling distillation a private fine-tune
+does not qualify it for the exception.
 
-   7. Disclaimer of Warranty. Unless required by applicable law or
-      agreed to in writing, Licensor provides the Work (and each
-      Contributor provides its Contributions) on an "AS IS" BASIS,
-      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
-      implied, including, without limitation, any warranties or conditions
-      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
-      PARTICULAR PURPOSE. You are solely responsible for determining the
-      appropriateness of using or redistributing the Work and assume any
-      risks associated with Your exercise of permissions under this License.
+3.4. What to release
 
-   8. Limitation of Liability. In no event and under no legal theory,
-      whether in tort (including negligence), contract, or otherwise,
-      unless required by applicable law (such as deliberate and grossly
-      negligent acts) or agreed to in writing, shall any Contributor be
-      liable to You for damages, including any direct, indirect, special,
-      incidental, or consequential damages of any character arising as a
-      result of this License or out of the use or inability to use the
-      Work (including but not limited to damages for loss of goodwill,
-      work stoppage, computer failure or malfunction, or any and all
-      other commercial damages or losses), even if such Contributor
-      has been advised of the possibility of such damages.
+  (a) Data. Publish all training and validation sets used to produce
+      or select the version across the entire coordinated project.
+      Include data unrelated to the Work, generated examples and their
+      methods, labels, preference records, rewards and split assignments
+      where used. Identify the starting model and its exact version.
+      Data used to develop a pre-existing base model independently of
+      this project is excluded. A list of sources is insufficient.
 
-   9. Accepting Warranty or Additional Liability. While redistributing
-      the Work or Derivative Works thereof, You may choose to offer,
-      and charge a fee for, acceptance of support, warranty, indemnity,
-      or other liability obligations and/or rights consistent with this
-      License. However, in accepting such obligations, You may act only
-      on Your own behalf and on Your sole responsibility, not on behalf
-      of any other Contributor, and only if You agree to indemnify,
-      defend, and hold each Contributor harmless for any liability
-      incurred by, or claims asserted against, such Contributor by reason
-      of your accepting any such warranty or additional liability.
+  (b) Weights. Publish all learned parameters of that version, together
+      with the configuration, tokenizer where applicable and instructions
+      needed to load and run it. Separately distributed files qualify
+      only if anyone can reconstruct the complete weights losslessly
+      from them. Provide the instructions and exact base weights in
+      that case. An API, an adapter for an unavailable base, or a
+      substitute model does not qualify.
 
-   END OF TERMS AND CONDITIONS
+A version produced without training or validation data, such as a
+direct merge of weights, requires a weights release. You may reference
+existing releases by exact version rather than duplicate files if they
+meet all applicable requirements. A single release may satisfy multiple
+obligations only if it satisfies each in full.
 
-   APPENDIX: How to apply the Apache License to your work.
+3.5. Terms and public access
 
-      To apply the Apache License to your work, attach the following
-      boilerplate notice, with the fields enclosed by brackets "[]"
-      replaced with your own identifying information. (Don't include
-      the brackets!)  The text should be enclosed in the appropriate
-      comment syntax for the file format. We also recommend that a
-      file or class name and description of purpose be included on the
-      same "printed page" as the copyright notice for easier
-      identification within third-party archives.
+License your rights in each required release under PNAI 1.0 or terms
+that give recipients at least the permissions in Section 1 and require
+the same disclosures, deadlines, public access and onward licensing as
+Section 3, including for successors. Preserve this license on the Work.
+Identify any third-party components and their terms. You need not
+relicense independent components if their terms permit the required
+release and do not prevent compliance. You may not offer an alternative
+license that lets recipients bypass these conditions on your contribution
+to a required release.
 
-   Copyright [yyyy] [name of copyright owner]
+If you cannot lawfully make one release, use the other where allowed.
+If no permitted option is lawful, obtain separate permission before the
+activity. Nothing here permits disclosure of private data or overrides
+third-party rights.
 
-   Licensed under the Apache License, Version 2.0 (the "License");
-   you may not use this file except in compliance with the License.
-   You may obtain a copy of the License at
+Identify the Work, the model or collection, the exact version, applicable
+terms, file checksums and download links. Use an official public site
+or profile, or a reliable public repository or archive. Link the release
+directly from the relevant product page, model card or dataset page.
+If none exists, list it on your public site or profile where someone
+looking for the model or collection can readily find it. An unlisted
+URL is insufficient.
 
-       http://www.apache.org/licenses/LICENSE-2.0
+Downloads must be free and require no individual approval. A free
+hosting account available on standard terms is acceptable. For one
+year from each release, use reasonable efforts to keep it accessible,
+repair broken links and replace unavailable hosts. After that year you
+need not maintain distribution of that release. Compliant recipients
+retain the right to use, mirror and redistribute it.
 
-   Unless required by applicable law or agreed to in writing, software
-   distributed under the License is distributed on an "AS IS" BASIS,
-   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-   See the License for the specific language governing permissions and
-   limitations under the License.
+4. Termination
+
+Your permissions terminate automatically on breach. For a first
+violation they are reinstated when you fully cure it before notice or
+within 30 days after receiving written notice from the Licensor. A late
+release starts its own full maintenance period on publication. Further
+violations require express reinstatement by the Licensor. Termination
+does not discharge duties already incurred or affect the rights of
+compliant recipients. Reinstatement does not waive claims arising before
+cure. The Licensor may seek remedies available under applicable law.
+
+5. Severability and disclaimer
+
+If any provision is unenforceable, the remainder continues to the extent
+permitted by law. Nothing here declares that a dataset, model or output
+is necessarily a derivative work.
+
+The Work is provided "as is," without express or implied warranties,
+including merchantability, fitness for a particular purpose and
+noninfringement. To the extent permitted by law, the Licensor is not
+liable for claims, losses or damages arising from this license or use
+of the Work, whether in contract, tort or otherwise.
